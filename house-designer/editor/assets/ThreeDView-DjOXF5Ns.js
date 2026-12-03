@@ -1,0 +1,1 @@
+import{o as e}from"./ThreeDView-0iU5sq7J.js";export{e as prepareModelMaterialForExport};
